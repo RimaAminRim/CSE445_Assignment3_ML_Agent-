@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.save
+*.save.*
+*_backup*.py
+*_before_recovery.py
